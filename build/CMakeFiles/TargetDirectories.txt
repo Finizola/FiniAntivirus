@@ -1,0 +1,3 @@
+C:/Users/leofi/Documents/PROJETOS/Fini Antivirus/build/CMakeFiles/FiniSCANNER.dir
+C:/Users/leofi/Documents/PROJETOS/Fini Antivirus/build/CMakeFiles/edit_cache.dir
+C:/Users/leofi/Documents/PROJETOS/Fini Antivirus/build/CMakeFiles/rebuild_cache.dir
